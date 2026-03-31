@@ -8,7 +8,7 @@ This repository contains all data, scripts, and configuration files needed to re
 
 ```
 .
-├── mydata.csv                          # Main experimental dataset
+├── synthetic_beta_prompt_file.csv      # Main experimental (prompt) dataset
 ├── ground_truth_data.csv               # Ablation dataset (precomputed statistics)
 ├── guided_decoding_open_llms.py        # Inference script for open-source models (via vLLM)
 ├── openai_inference.py                 # Inference script for OpenAI models (API-based)
@@ -31,7 +31,7 @@ The pipeline follows a sequential workflow: **inference → processing → evalu
 
 Two CSV files define the experimental inputs:
 
-- **`mydata.csv`** — Contains all LLM prompts for the standard experiment, linked to ground truth Beta distribution parameters (mode `m` and hypothetical prior sample size `k`).
+- **`synthetic_beta_prompt_file.csv`** — Contains all LLM prompts for the standard experiment, linked to ground truth Beta distribution parameters (mode `m` and hypothetical prior sample size `k`).
 - **`ground_truth_data.csv`** — Contains prompts for the precomputed ablation, where `m` and `k` are stated explicitly in the prompt rather than requiring inference from raw samples.
 
 ### 2. Inference
